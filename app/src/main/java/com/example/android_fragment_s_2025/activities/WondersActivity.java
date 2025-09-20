@@ -12,6 +12,7 @@ import androidx.viewpager2.widget.ViewPager2;
 
 import com.example.android_fragment_s_2025.R;
 import com.example.android_fragment_s_2025.adapters.ViewPagerAdapterCountries;
+import com.example.android_fragment_s_2025.adapters.ViewPagerAdapterWonders;
 import com.google.android.material.tabs.TabLayout;
 import com.google.android.material.tabs.TabLayoutMediator;
 
@@ -30,7 +31,7 @@ public class WondersActivity extends AppCompatActivity {
         });
         tabLayoutWonders = findViewById(R.id.tabLayoutWonders);
         viewPagerWonders = findViewById(R.id.viewPagerWonders);
-        ViewPagerAdapterCountries adapter = new ViewPagerAdapterCountries(getSupportFragmentManager(),getLifecycle());
+        ViewPagerAdapterWonders adapter = new ViewPagerAdapterWonders(getSupportFragmentManager(),getLifecycle());
 
         viewPagerWonders.setAdapter(adapter);
         TabLayoutMediator tabLayoutMediator = new TabLayoutMediator(tabLayoutWonders, viewPagerWonders
